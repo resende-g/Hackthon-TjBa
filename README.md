@@ -1,86 +1,63 @@
-# README: Fundamentos de Programação e Desenvolvimento Seguro
-
-## 1. Visão Geral do Projeto/Código
-
-Este material descreve a estrutura de um corpo de conhecimento focado na introdução à programação em Python e em práticas de **desenvolvimento de software seguro**. O projeto enfatiza a filosofia de simplicidade do Python e a importância de adotar metodologias de planejamento e segurança desde o início do ciclo de vida do desenvolvimento.
-
-O propósito do código é o **aprendizado objetivo e divertido da programação**, abordando elementos da programação estruturada e conceitos iniciais de **Orientação a Objetos (POO)**, além de aplicações práticas em **Sistemas Operacionais**, como concorrência e escalonamento.
-
-## 2. Tecnologias e Linguagens Principais
-
-| Tecnologia/Conceito | Descrição |
-| :--- | :--- |
-| **Python** | Linguagem de programação escolhida por ser simples, fácil de aprender e rápida para codificar. É ideal para introdução à programação e é **totalmente orientada a objetos** (onde tudo é um objeto). |
-| **Metodologia PREVICE** | Uma metodologia de planejamento e desenvolvimento de software com IA que significa **Planejamento, Revisão, Execução, Validação e Confirmação**. |
-| **Protótipos de Alta Fidelidade (MOC)** | O desenvolvimento é feito preparando o sistema para integração com o *back end* usando **dados fictícios (MOC)**. Isso permite a evolução da aplicação sem retrabalho. |
-| **Concorrência/Threads** | Uso do módulo `threading` para executar tarefas simultaneamente, com técnicas de sincronização para evitar corrupção de dados (ex.: o problema Produtor vs. Consumidor). |
-
-## 3. Configuração Inicial (Setup)
-
-O ambiente Python (linguagem, interpretador, módulos e ferramentas) é super simples de instalar.
-
-### 3.1. Instalação do Python e IDE
-1.  **Verificação:** Em sistemas Linux, o Python geralmente já está instalado. Verifique usando `python --version` no console.
-2.  **Windows:** Baixe o instalador no site oficial `www.python.org`. **Não se esqueça de marcar a opção "Add Python 3.8 to PATH"** na primeira tela de instalação.
-3.  **Ambiente de Desenvolvimento:** O **IDLE** é o ambiente de desenvolvimento integrado para Python, lançado em cada versão desde a 2.3, e é excelente para aprender programação. Para usuários avançados, recomenda-se o **Pycharm** da JetBrains, que é mais produtivo e possui facilidades de depuração.
-
-### 3.2. Primeiro Programa
-Tradicionalmente, o primeiro programa ao aprender uma nova linguagem é um "Hello World". Você pode escrevê-lo e executá-lo no console da linguagem Python. Para criar um módulo Python (sequência de comandos em um arquivo), use a opção "File" > "New File" no IDLE e pressione F5 para executar.
-
-## 4. Estrutura e Conceitos Chave do Código (Python)
-
-### 4.1. Características da Linguagem
-*   **Facilidade:** Fácil de aprender, ler e compreender.
-*   **Blocos de Código:** Utiliza **indentação para marcação de blocos** (recuo entre a margem e o início da instrução), diferentemente de outras linguagens que usam chaves `{}`.
-*   **Tipos de Dados:** Os tipos principais são *int* (inteiros), *float* (ponto flutuante), *complex* (complexos) e *bool* (lógicos: `True` ou `False`).
-*   **Variáveis e Constantes:** Variáveis são declaradas simplesmente definindo um nome e atribuindo um valor. A definição de nomes semânticos é recomendada para documentação. Python não possui uma maneira explícita de declarar constantes, mas isso pode ser simulado usando variáveis com nomes significativos ou funções que retornam o valor.
-
-### 4.2. Estruturas de Controle
-| Tipo | Palavras-chave | Descrição |
-| :--- | :--- | :--- |
-| **Condicionais** | `if`, `else`, `elif` | Permitem decidir a ordem de execução dos comandos a partir de condições pré-estabelecidas. O `elif` (contração de `else if`) é uma solução elegante para minimizar o excesso de indentação em múltiplos testes. |
-| **Repetição (Laços/Loops)** | `while`, `for`, `break` | Usadas para repetir um trecho de código diversas vezes até que uma condição seja satisfeita. O comando `break` é usado para **quebrar (forçar a saída)** da execução de uma estrutura de repetição. |
-| **Operadores** | `==`, `!=`, `>`, `<`, `>=`, `<=`, `and`, `or`, `not` | Usados para realizar testes comparativos e lógicos. Uma expressão é considerada **verdadeira** se possuir valor diferente de zero. |
-
-### 4.3. Estruturas de Dados
-*   **Listas:** Estrutura de dados que utiliza **índices** para acessar seus elementos, começando em 0. Métodos comuns incluem `append()` (adicionar ao final), `insert()` (incluir em índice específico), `pop()` (remover por índice, ou o último se omitido), `remove()` (remover primeira ocorrência do elemento), e funções como `len()`, `min()`, `max()`, e `sum()`.
-*   **List Comprehensions:** Uma maneira menos verbosa de criar listas.
-*   **Dicionários:** Estrutura que utiliza **chaves** (em vez de índices) para acessar seus elementos. Chaves podem ser obtidas usando `keys()` e valores usando `values()`. Elementos podem ser incluídos ou alterados usando o método `update()`.
-*   **Matrizes:** Representadas como **listas aninhadas**. Para percorrer, utilizam-se laços `for` aninhados. Um elemento está *abaixo* da diagonal principal se $i > j$, e *acima* se $i < j$ (em uma matriz genérica).
-
-### 4.4. Orientação a Objetos (POO)
-O conceito central é a **Classe**, que é o **molde** para a criação de **Objetos** (instâncias da classe).
-*   **Declaração:** Usa-se a palavra reservada `class` seguida do nome (iniciando com letra maiúscula, notação *CamelCase*).
-*   **Métodos:** Funções dentro de uma classe. O primeiro parâmetro é sempre `self`, que representa o objeto a ser recebido.
-*   **Construtor:** O método especial `__init__(self, ...)` é usado na criação e inicialização dos objetos, configurando seus atributos.
-
-## 5. Práticas de Desenvolvimento Seguro e Compliance
-
-O desenvolvimento e a manutenção do código devem seguir os requisitos de segurança e conformidade, conforme as normas ABNT NBR ISO/IEC 27001 e 27002.
-
-### 5.1. Segurança no Ciclo de Vida do Software (SDLC)
-É essencial estabelecer e aplicar **regras para o desenvolvimento seguro de software e sistemas**.
-
-*   **Codificação Segura (8.28):** Princípios de codificação segura devem ser aplicados para **reduzir o número de vulnerabilidades**. É proibido o uso de técnicas de design inseguras, como o **uso de senhas no código-fonte**.
-*   **Separação de Ambientes (8.31):** Ambientes de desenvolvimento, testes e produção **devem ser separados e protegidos** para evitar o comprometimento do ambiente de produção e dos dados.
-*   **Acesso ao Código-Fonte (8.4):** O acesso de leitura e escrita ao código-fonte, ferramentas de desenvolvimento e bibliotecas de software deve ser **adequadamente gerenciado**. O acesso deve ser estritamente controlado para evitar a introdução de funcionalidades não autorizadas.
-*   **Gestão de Configuração (8.9):** As configurações de segurança de hardware, software e redes devem ser estabelecidas, documentadas, implementadas e monitoradas. Devem ser definidos **modelos-padrão para configuração segura**.
-*   **Gestão de Mudanças (8.32):** Mudanças nos recursos de tratamento de informações devem estar sujeitas a procedimentos de gestão de mudanças para preservar a segurança da informação. O controle inadequado é uma **causa comum de falhas de sistema ou segurança**.
-
-### 5.2. Gestão de Riscos e Continuidade
-*   **Gestão de Vulnerabilidades Técnicas (8.8):** É crucial ter um **inventário preciso de ativos** (fornecedor, versão) como pré-requisito para identificar e corrigir vulnerabilidades técnicas. Deve-se implementar um **processo de gerenciamento de atualização de software** (patches) para assegurar que apenas atualizações aprovadas sejam instaladas.
-*   **Backup e Logs (8.13, 8.15):** Cópias de backup de informações, software e sistemas devem ser **mantidas e testadas regularmente**. **Logs** que registrem atividades, exceções e falhas devem ser produzidos, armazenados, protegidos e analisados para gerar evidências e identificar eventos de segurança.
-*   **Prontidão de TIC (5.30/8.14):** Recursos de tratamento de informações devem ser implementados com **redundância suficiente** para atender aos requisitos de disponibilidade. A prontidão da TIC deve ser planejada, implementada e testada com base nos objetivos de continuidade de negócios.
-
-### 5.3. Conformidade Legal
-O projeto deve atender aos requisitos legais, estatutários, regulamentares e contratuais pertinentes à segurança da informação.
-
-*   **Proteção de Dados Pessoais (LGPD - Lei 13.709/18):** A organização deve identificar e atender aos requisitos relativos à **preservação da privacidade e proteção de Dados Pessoais (DP)** de acordo com as leis aplicáveis.
-*   **Acesso à Informação (LAI - Lei 12.527/11):** O Estado tem o dever de garantir o direito de acesso à informação, que deve ser franqueada de forma transparente, clara e em **linguagem de fácil compreensão**. A informação deve ser disponibilizada mediante **procedimentos objetivos e ágeis**.
-*   **Direitos de Propriedade Intelectual (5.32):** Publicar procedimentos para o compliance dos direitos de propriedade intelectual que definam o uso adequado de software e produtos de informação. O software deve ser adquirido apenas de fontes conhecidas e confiáveis.
-
-## 6. Documentação e Suporte
-
-*   **Comentários:** Os comentários (iniciados por `#` para linha única ou `'''` para múltiplas linhas) são notas adicionadas para descrever como funciona um determinado trecho do programa e não são executados.
-*   **Exercícios e Referências:** Cada capítulo do material de origem apresenta exercícios resolvidos e propostos, com soluções disponíveis no GitHub e *playlists* no YouTube para complementar o conteúdo.
-*   **Estrutura da Documentação:** A documentação do código (informação documentada) deve assegurar identificação, descrição, formato, meio, controle de mudanças (versão) e retenção.
+README: Esperança - Chatbot de Justiça Multiportas
+1. Visão Geral
+O projeto Esperança é um Chatbot de Inteligência Artificial (IA) desenvolvido para atuar como assistente virtual de serviços públicos, inicialmente focado na Bahia. Sua missão é traduzir direitos e mostrar os passos claros para resolver problemas de forma acessível para todos.
+O objetivo central é a redução da sobrecarga do sistema judiciário e a orientação do cidadão sobre as diversas formas de resolução de conflitos (Justiça Multiportas), que incluem meios autocompositivos (conciliação e mediação), órgãos administrativos e canais digitais, para além do ajuizamento de ações judiciais.
+O projeto visa solucionar o problema da linguagem complexa, a dificuldade no acesso à informação e a falta de acessibilidade que separam o cidadão da Justiça.
+1.1. Contexto e Impacto
+O desenvolvimento do Esperança está alinhado com o Desafio 1 do Hackathon+ TJBA Nº 01/2025, que busca soluções para a dificuldade do cidadão em ter acesso a todas as formas de justiça.
+O Brasil é um país com alta litigiosidade (39 milhões de novos processos registrados em 2024 e 93,8 milhões em estoque), e o Judiciário consome R$ 132,8 bilhões anualmente (equivalente a 1,2% do PIB). Soluções como o Esperança são urgentes.
+O nome "Esperança" inspira-se sutilmente na história de Esperança Garcia, a escrava que escreveu uma petição.
+2. Funcionalidades Chave
+1. Tradução de Direitos e Passos Claros: Traduz informações complexas sobre direitos e mostra o caminho acessível para resolver problemas.
+2. Busca e Diagnóstico Simplificado: Utiliza uma Pergunta Central clara ("Qual é o seu problema?") e um campo de busca simplificado por palavras-chave (ex: "luz", "dívida", "vizinho").
+3. Mapeamento de Soluções (Multiportas): Direciona o usuário para o canal mais adequado, utilizando um banco de dados atualizado com agências reguladoras, câmaras de mediação e arbitragem.
+4. Acessibilidade Ampliada: Inclui navegação por voz e Libras (Língua Brasileira de Sinais). O sistema de Libras utiliza um avatar tridimensional que traduz o conteúdo. O design incorpora um Botão de Áudio para ouvir o texto.
+5. Pedagogia do Diálogo: A interação evita jargões jurídicos (estilo "bancário") e adota perguntas de problematização ("O que você já fez para tentar resolver?") para envolver o usuário e guiar o encaminhamento.
+6. Dados Jurídicos (Potencial Futuro): Previsão de integração com dados processuais públicos, possivelmente utilizando a API Pública do Datajud para acesso a metadados de processos judiciais de todo o Brasil ou prototipação de buscas de precedentes jurídicos com IA (usando o Gemini).
+3. Arquitetura e Tecnologia
+O projeto segue uma abordagem de AI-Driven Development (Desenvolvimento Orientado por IA), utilizando a metodologia PREVICE (Planejamento, Revisão, Execução, Validação e Confirmação).
+Componente
+Tecnologia/Conceito
+Detalhes
+IA (NLP/Geração)
+Google Gemini API
+Serviço baseado em nuvem para respostas inteligentes e conversacionais.
+Desenvolvimento/Frontend
+Next.js / TypeScript
+Framework React para construir aplicações web rápidas e escaláveis. O projeto no ambiente de desenvolvimento Lovable utiliza TypeScript (extensão .tsx).
+Protótipo Rápido
+Lovable / Vibe Coding
+Ferramenta utilizada para prototipação de alta fidelidade e aceleração do desenvolvimento.
+Banco de Dados/Backend
+Supabase
+Backend como serviço (Baas) usado para autenticação e dados na prototipagem.
+Arquitetura
+Camada de Abstração e MOC (Mock Data)
+Estrutura essencial para todas as chamadas de API, permitindo alternar facilmente entre dados fictícios (MOC) — utilizados para prototipar sem integrar ao backend real — e o backend real.
+Design/UX
+Acessibilidade, Alto Contraste
+Prioriza clareza e legibilidade (corpo do texto em sans-serif). Inspiração visual sutil em "papel antigo" ou "pergaminho" para títulos (fonte serif como Merriweather ou Lora).
+Acessibilidade
+VLibras (Potencial)
+O VLibras é um software público brasileiro que traduz conteúdos em português para Libras através de um avatar 3D, sendo uma solução de código aberto.
+4. Requisitos de Segurança e Conformidade (Compliance)
+O projeto, especialmente por lidar com acesso à justiça e dados de cidadãos, deve aderir a rigorosos padrões de segurança e conformidade:
+4.1. Lei Geral de Proteção de Dados (LGPD)
+A organização deve identificar e atender aos requisitos relativos à preservação da privacidade e proteção de Dados Pessoais (DP).
+• É crucial o tratamento seguro de dados pessoais sensíveis.
+• O agente de tratamento (setor público) deve fornecer informações claras, precisas e facilmente acessíveis sobre o tratamento dos dados, em conformidade com os princípios da transparência e do livre acesso.
+• É garantido o direito de o titular solicitar acesso a informações sobre o tratamento de seus dados pessoais.
+4.2. Lei de Acesso à Informação (LAI)
+O Estado tem o dever de garantir o direito de acesso à informação, que deve ser franqueada de forma transparente, clara e em linguagem de fácil compreensão. As informações devem ser disponibilizadas mediante procedimentos objetivos e ágeis.
+4.3. Normas de Segurança (ISO/IEC 27001 e 27002)
+As regras para o desenvolvimento seguro de software e sistemas devem ser aplicadas.
+• Codificação Segura (8.28): Princípios de codificação segura devem ser aplicados para reduzir vulnerabilidades. É proibido o uso de senhas no código-fonte e de técnicas de design inseguras.
+• Gestão de Configuração (8.9): As configurações de segurança de hardware, software e redes devem ser estabelecidas, documentadas e monitoradas.
+• Segregação de Ambientes (8.31): Ambientes de desenvolvimento, testes e produção devem ser separados e protegidos para evitar o comprometimento do ambiente de produção.
+• Controle de Acesso ao Código-Fonte (8.4): O acesso deve ser gerido de forma adequada para evitar a introdução de funcionalidades não autorizadas.
+• Proteção de Propriedade Intelectual (5.32): Deve-se utilizar software adquirido apenas de fontes conhecidas e confiáveis.
+5. Instalação e Execução
+O projeto é baseado em tecnologias web modernas (Next.js/TypeScript).
+1. Ferramentas: O desenvolvimento inicial foi realizado usando a ferramenta de AI Coding Lovable.
+2. Exportação: Após a prototipação e validação, o projeto deve ser exportado para um repositório Git (ex: GitHub), garantindo o versionamento de código e a independência do ambiente de prototipação.
+3. Configuração de Backend: A integração com o backend real (Supabase, ou outro) deve ser feita somente após a validação do protótipo, aproveitando a Camada de Abstração previamente construída para alternar as requisições de MOC para o backend de forma segura.
