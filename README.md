@@ -1,7 +1,3 @@
-Este README é baseado nas informações fornecidas nos materiais de origem, que abrangem a **linguagem de programação Python**, metodologias de desenvolvimento de software assistidas por IA, princípios de **Segurança da Informação** (conforme ISO/IEC 27001 e 27002) e requisitos de **Conformidade Legal** (LGPD e LAI).
-
-***
-
 # README: Fundamentos de Programação e Desenvolvimento Seguro
 
 ## 1. Visão Geral do Projeto/Código
