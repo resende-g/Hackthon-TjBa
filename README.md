@@ -56,6 +56,11 @@ Edite `server/canais.json` e atualize `fonte` e `conferido`. O contato muda na c
 
 Antes de um uso real com o público faltam, pelo menos: avaliação das respostas por profissionais do Direito, análise de impacto pela LGPD e contatos das unidades do interior.
 
+## Histórico
+
+- **v1, outubro de 2025:** protótipo apresentado no hackathon. O código original está no commit "Extrai o código do zip para o repositório".
+- **v2, dezembro de 2026:** a versão atual, com servidor, contatos e páginas refeitos.
+
 ## Licença
 
 [GPL-3.0](LICENSE)
