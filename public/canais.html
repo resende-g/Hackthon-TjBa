@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telefones e serviços | Esperança</title>
+  <meta name="description" content="Contatos de serviços públicos da Bahia para resolver problemas com ou sem processo.">
+  <meta name="theme-color" content="#0b3d91">
+  <link rel="icon" href="/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/canais.js"></script>
+  <script defer src="/js/vlibras.js"></script>
+</head>
+<body class="tela">
+  <div class="painel">
+    <header class="topo">
+      <a href="/" class="botao-icone" aria-label="Voltar ao início">
+        <svg class="icone" aria-hidden="true"><use href="/img/icones.svg#voltar"/></svg>
+      </a>
+      <div class="topo-texto">
+        <h1>Telefones e serviços</h1>
+        <p>Do caminho mais simples ao mais formal</p>
+      </div>
+    </header>
+    <main class="canais">
+      <label for="busca">Buscar por assunto</label>
+      <input type="search" id="busca" placeholder="Ex.: luz, dívida, vizinho" autocomplete="off">
+      <p id="resultado" class="aviso" role="status"></p>
+      <div id="lista"></div>
+      <p class="canais-chat"><a href="/chat.html">Não achou? Converse com a Esperança</a></p>
+    </main>
+  </div>
+</body>
+</html>

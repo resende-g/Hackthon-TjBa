@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conversa com a Esperança</title>
+  <meta name="description" content="Converse com a Esperança e descubra qual serviço procurar.">
+  <meta name="theme-color" content="#0b3d91">
+  <link rel="icon" href="/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/chat.js"></script>
+  <script defer src="/js/vlibras.js"></script>
+</head>
+<body class="tela">
+  <div class="painel">
+    <header class="topo">
+      <a href="/" class="botao-icone" aria-label="Voltar ao início">
+        <svg class="icone" aria-hidden="true"><use href="/img/icones.svg#voltar"/></svg>
+      </a>
+      <img src="/img/avatar.webp" alt="" width="44" height="44" class="avatar">
+      <div class="topo-texto">
+        <h1>Esperança</h1>
+        <p>Serviços públicos na Bahia</p>
+      </div>
+      <button type="button" id="leitura" class="botao-icone" aria-pressed="false" aria-label="Ler respostas em voz alta" title="Ler respostas em voz alta">
+        <svg class="icone" aria-hidden="true"><use href="/img/icones.svg#som"/></svg>
+      </button>
+    </header>
+
+    <main id="mensagens" class="mensagens" role="log" aria-label="Conversa" tabindex="0"></main>
+
+    <div id="sugestoes" class="sugestoes" role="group" aria-label="Exemplos de problemas"></div>
+
+    <footer class="rodape">
+      <p id="aviso" class="aviso" role="status"></p>
+      <form id="formulario" class="formulario">
+        <label for="entrada" class="so-leitor">Seu problema</label>
+        <textarea id="entrada" rows="1" maxlength="2000" placeholder="Conte seu problema" enterkeyhint="send"></textarea>
+        <button type="button" id="microfone" class="botao-redondo" aria-pressed="false" aria-label="Falar">
+          <svg class="icone" aria-hidden="true"><use href="/img/icones.svg#mic"/></svg>
+        </button>
+        <button type="submit" id="enviar" class="botao-redondo botao-enviar" aria-label="Enviar">
+          <svg class="icone" aria-hidden="true"><use href="/img/icones.svg#enviar"/></svg>
+        </button>
+      </form>
+      <div id="fim" class="fim" hidden>
+        <button type="button" id="nova" class="botao botao-principal">Nova conversa</button>
+        <button type="button" id="baixar" class="botao">Baixar conversa</button>
+      </div>
+      <p class="rodape-nota">A Esperança pode errar. Não informe CPF nem senhas. <a href="/canais.html">Telefones e serviços</a></p>
+    </footer>
+  </div>
+  <noscript><p class="sem-script">Esta conversa precisa de JavaScript. O Disque Defensoria atende pelo 129.</p></noscript>
+</body>
+</html>
