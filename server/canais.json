@@ -1,0 +1,274 @@
+[
+  {
+    "id": "emergencia",
+    "nome": "Emergência: Polícia Militar",
+    "porta": "Urgência",
+    "para": "Crime acontecendo agora ou risco imediato à vida.",
+    "temas": "perigo ameaça agressão assalto violência socorro",
+    "contatos": [{ "tipo": "telefone", "valor": "190" }]
+  },
+  {
+    "id": "ligue180",
+    "nome": "Ligue 180: Central de Atendimento à Mulher",
+    "porta": "Urgência",
+    "para": "Violência contra a mulher: orientação e denúncia, 24 horas, ligação gratuita.",
+    "temas": "violência doméstica maria da penha marido companheiro agressão medida protetiva",
+    "contatos": [
+      { "tipo": "telefone", "valor": "180" },
+      { "tipo": "whatsapp", "valor": "(61) 9610-0180" },
+      { "tipo": "email", "valor": "central180@mulheres.gov.br" }
+    ],
+    "fonte": "https://www.gov.br/mulheres/pt-br/ligue180",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "cvv",
+    "nome": "CVV: apoio emocional",
+    "porta": "Urgência",
+    "para": "Conversa gratuita e sigilosa para quem está em sofrimento, 24 horas.",
+    "temas": "tristeza suicídio desespero sofrimento",
+    "contatos": [{ "tipo": "telefone", "valor": "188" }],
+    "fonte": "https://cvv.org.br/",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "procon",
+    "nome": "PROCON-BA",
+    "porta": "Órgãos especializados",
+    "para": "Problemas de consumo: compra com defeito, cobrança indevida, serviço mal prestado.",
+    "temas": "loja compra defeito cobrança banco cartão produto entrega garantia nome sujo",
+    "contatos": [
+      { "tipo": "telefone", "valor": "0800 071 5353" },
+      { "tipo": "whatsapp", "valor": "(71) 4020-5353" },
+      { "tipo": "endereco", "valor": "Rua Carlos Gomes, 746, Centro, Salvador" }
+    ],
+    "fonte": "https://www.ba.gov.br/justica/84/postos-de-atendimento-procon-ba",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "consumidor-gov",
+    "nome": "Consumidor.gov.br",
+    "porta": "Órgãos especializados",
+    "para": "Reclamação on-line direto com a empresa cadastrada, que tem até 10 dias para responder.",
+    "temas": "loja compra banco telefone internet companhia aérea voo cobrança",
+    "contatos": [{ "tipo": "site", "valor": "https://www.consumidor.gov.br" }],
+    "fonte": "https://www.consumidor.gov.br/pages/principal/",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "coelba",
+    "nome": "Neoenergia Coelba",
+    "porta": "Órgãos especializados",
+    "para": "Conta de luz, falta de energia e religação. É o primeiro passo, e guarde o número de protocolo.",
+    "temas": "luz energia elétrica conta apagão corte religação poste",
+    "contatos": [
+      { "tipo": "telefone", "valor": "116" },
+      { "tipo": "whatsapp", "valor": "(71) 3370-6350" },
+      { "tipo": "telefone", "valor": "0800 071 7676", "nota": "ouvidoria, se o atendimento não resolver" }
+    ],
+    "fonte": "https://www.neoenergia.com/web/bahia/sua-casa/canais-de-atendimento",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "aneel",
+    "nome": "ANEEL",
+    "porta": "Órgãos especializados",
+    "para": "Problema com a conta de luz que a Coelba e a ouvidoria dela não resolveram.",
+    "temas": "luz energia elétrica conta corte",
+    "contatos": [{ "tipo": "telefone", "valor": "167" }],
+    "fonte": "https://www.gov.br/pt-br/servicos/registrar-reclamacao-sobre-demanda-junto-a-distribuidora-de-energia-eletrica-ANEEL",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "embasa",
+    "nome": "EMBASA",
+    "porta": "Órgãos especializados",
+    "para": "Conta de água, vazamento, falta de água e esgoto.",
+    "temas": "água esgoto vazamento conta saneamento",
+    "contatos": [
+      { "tipo": "telefone", "valor": "0800 0555 195" },
+      { "tipo": "site", "valor": "https://www.embasa.ba.gov.br" }
+    ],
+    "fonte": "https://www.embasa.ba.gov.br/",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "anatel",
+    "nome": "ANATEL",
+    "porta": "Órgãos especializados",
+    "para": "Telefone, internet e TV por assinatura, depois de reclamar na operadora e pegar o protocolo.",
+    "temas": "celular internet operadora telefone chip tv",
+    "contatos": [{ "tipo": "telefone", "valor": "1331" }],
+    "fonte": "https://www.gov.br/anatel/pt-br/canais_atendimento/telefone",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "ans",
+    "nome": "ANS",
+    "porta": "Órgãos especializados",
+    "para": "Plano de saúde: negativa de cobertura, demora para marcar, reajuste.",
+    "temas": "plano saúde convênio cirurgia exame reajuste negativa",
+    "contatos": [{ "tipo": "telefone", "valor": "0800 701 9656" }],
+    "fonte": "https://www.gov.br/ans/pt-br/canais_atendimento/canais-de-atendimento-ao-consumidor-1",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "detran",
+    "nome": "DETRAN-BA",
+    "porta": "Órgãos especializados",
+    "para": "Multa, CNH, licenciamento e documento de veículo.",
+    "temas": "carro moto multa cnh carteira habilitação licenciamento veículo trânsito",
+    "contatos": [
+      { "tipo": "telefone", "valor": "(71) 4020-5353", "nota": "central do SAC" },
+      { "tipo": "site", "valor": "https://www.ba.gov.br/detran" }
+    ],
+    "fonte": "https://www.ba.gov.br/detran/",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "inss",
+    "nome": "INSS",
+    "porta": "Órgãos especializados",
+    "para": "Aposentadoria, auxílio, BPC e pensão. O pedido no INSS vem antes da Justiça.",
+    "temas": "aposentadoria auxílio doença benefício bpc loas pensão perícia",
+    "contatos": [
+      { "tipo": "telefone", "valor": "135" },
+      { "tipo": "site", "valor": "https://meu.inss.gov.br" }
+    ],
+    "fonte": "https://www.gov.br/inss/pt-br/canais_atendimento",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "inema",
+    "nome": "INEMA",
+    "porta": "Órgãos especializados",
+    "para": "Desmatamento, poluição e crimes contra animais silvestres. Aceita denúncia anônima.",
+    "temas": "meio ambiente desmatamento poluição queimada animal silvestre rio",
+    "contatos": [
+      { "tipo": "telefone", "valor": "0800 071 1400" },
+      { "tipo": "email", "valor": "denuncia@inema.ba.gov.br" }
+    ],
+    "fonte": "https://www.ba.gov.br/inema/iniciativas/disque-denuncia",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "cejusc",
+    "nome": "CEJUSC Virtual (TJBA)",
+    "porta": "Acordo",
+    "para": "Conciliação e mediação gratuitas, sem processo: vizinho, dívida, família, batida de carro.",
+    "temas": "vizinho dívida acordo família divórcio pensão alimentícia guarda barulho muro mediação conciliação aluguel",
+    "contatos": [
+      { "tipo": "whatsapp", "valor": "(71) 99979-1295" },
+      { "tipo": "telefone", "valor": "(71) 3372-5080" },
+      { "tipo": "email", "valor": "cejuscvirtual@tjba.jus.br" },
+      { "tipo": "site", "valor": "https://www.tjba.jus.br/nupemec/contatos-cejuscs/", "nota": "lista de todas as unidades" }
+    ],
+    "fonte": "https://www.tjba.jus.br/nupemec/cejusc-virtual/",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "mpba",
+    "nome": "Ministério Público da Bahia",
+    "porta": "Direitos coletivos",
+    "para": "Problema que atinge muita gente, ou direitos de crianças, idosos, pessoas com deficiência e saúde pública.",
+    "temas": "criança adolescente idoso escola hospital corrupção prefeitura coletivo deficiência",
+    "contatos": [
+      { "tipo": "telefone", "valor": "127", "nota": "na capital" },
+      { "tipo": "telefone", "valor": "0800 071 1422", "nota": "no interior" },
+      { "tipo": "site", "valor": "https://atendimento.mpba.mp.br" }
+    ],
+    "fonte": "https://www.mpba.mp.br/",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "delegacia-virtual",
+    "nome": "Delegacia Virtual",
+    "porta": "Justiça e polícia",
+    "para": "Boletim de ocorrência pela internet. Crimes com morte ou lesão grave exigem ir à delegacia.",
+    "temas": "roubo furto golpe pix estelionato perda documento ameaça bo ocorrência polícia",
+    "contatos": [{ "tipo": "site", "valor": "https://delegaciavirtual.sinesp.gov.br" }],
+    "fonte": "https://www.ba.gov.br/policiacivil/646/delegacia-virtual",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "trt5",
+    "nome": "Justiça do Trabalho (TRT-5)",
+    "porta": "Justiça e polícia",
+    "para": "Demissão, salário atrasado, FGTS, horas extras e carteira não assinada.",
+    "temas": "trabalho emprego patrão demissão fgts salário hora extra rescisão carteira",
+    "contatos": [
+      { "tipo": "telefone", "valor": "(71) 3284-6560" },
+      { "tipo": "telefone", "valor": "(71) 3284-6590" },
+      { "tipo": "site", "valor": "https://www.trt5.jus.br/fale-conosco" }
+    ],
+    "fonte": "https://www.trt5.jus.br/fale-conosco",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "jfba",
+    "nome": "Justiça Federal na Bahia (JFBA)",
+    "porta": "Justiça e polícia",
+    "para": "Causas contra INSS, Caixa, Correios e União. O juizado aceita pedido pela internet, sem advogado.",
+    "temas": "inss caixa correios federal união aposentadoria juizado",
+    "contatos": [
+      { "tipo": "whatsapp", "valor": "(71) 3616-4656" },
+      { "tipo": "site", "valor": "https://www.trf1.jus.br/trf1/atermacao-on-line/atermacao-online", "nota": "abrir pedido sem advogado" }
+    ],
+    "fonte": "https://www.trf1.jus.br/sjba/servicos/atendimento-via-whatsapp",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "treba",
+    "nome": "Justiça Eleitoral (TRE-BA)",
+    "porta": "Justiça e polícia",
+    "para": "Título de eleitor e denúncias eleitorais.",
+    "temas": "título eleitor eleição voto campanha biometria",
+    "contatos": [
+      { "tipo": "telefone", "valor": "(71) 3373-7000" },
+      { "tipo": "whatsapp", "valor": "(71) 3373-7000" }
+    ],
+    "fonte": "https://www.ba.gov.br/ouvidoria/tre",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "juizados",
+    "nome": "Juizados Especiais (TJBA)",
+    "porta": "Justiça e polícia",
+    "para": "Causas cíveis menores, quando o acordo não funciona. Até 20 salários mínimos, dá para entrar sem advogado.",
+    "temas": "pequenas causas processo indenização dano moral juizado",
+    "contatos": [
+      { "tipo": "telefone", "valor": "(71) 3483-3658" },
+      { "tipo": "site", "valor": "https://www.tjba.jus.br/juizadosespeciais/" }
+    ],
+    "fonte": "https://www.tjba.jus.br/juizadosespeciais/",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "dpe",
+    "nome": "Defensoria Pública do Estado (DPE-BA)",
+    "porta": "Advogado de graça",
+    "para": "Quem não pode pagar advogado, em casos de família, moradia, saúde, crime e consumo.",
+    "temas": "advogado gratuito defensor pensão alimentícia divórcio despejo preso",
+    "contatos": [
+      { "tipo": "telefone", "valor": "129" },
+      { "tipo": "site", "valor": "https://www.defensoria.ba.def.br/atendimento/agende-seu-atendimento/" },
+      { "tipo": "telefone", "valor": "(71) 99913-9108", "nota": "plantão na capital, só urgências em feriados e fins de semana" },
+      { "tipo": "telefone", "valor": "(71) 98454-9424", "nota": "plantão no interior, só urgências em feriados e fins de semana" }
+    ],
+    "fonte": "https://www.defensoria.ba.def.br/atendimento/agende-seu-atendimento/",
+    "conferido": "2026-12-23"
+  },
+  {
+    "id": "dpu",
+    "nome": "Defensoria Pública da União (DPU)",
+    "porta": "Advogado de graça",
+    "para": "Quem não pode pagar advogado, em casos contra INSS, Caixa e outros órgãos federais.",
+    "temas": "advogado gratuito federal inss caixa benefício",
+    "contatos": [
+      { "tipo": "endereco", "valor": "Av. Paulo VI, 844, Pituba, Salvador" },
+      { "tipo": "site", "valor": "https://www.dpu.def.br/estado-bahia", "nota": "telefones de cada unidade" }
+    ],
+    "fonte": "https://www.dpu.def.br/estado-bahia",
+    "conferido": "2026-12-23"
+  }
+]
