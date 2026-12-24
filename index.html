@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esperança - Assistente Virtual</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container-inicio">
+        <header class="inicio-header">
+            <img src="src\esperanca.png" alt="Logo do Chatbot Esperança" class="app-icon">
+            <h1 class="app-title">Esperança</h1>
+        </header>
+        <main class="inicio-main">
+            <p class="instrucao-principal"><b>Nos conte seu problema</b></p>
+            <div class="caixa-texto-info">
+                <p>Descreva seu problema de forma simples</p>
+                <span>use palavras-chave como 'conta de luz'</span>
+            </div>
+            <a href="chat.html" class="mic-button-link" aria-label="Iniciar chat por voz">
+                <div class="mic-button-pulsing">
+                    <img src="src\mic.png" alt="Ícone de microfone" class="mic-icon">                </div>
+            </a>
+        </main>
+        <footer class="inicio-footer">
+            <p><b>Não guardamos nenhum dado pessoal</b></p>
+        </footer>
+    </div>
+    
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+</body>
+</html>

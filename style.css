@@ -1,0 +1,323 @@
+/* Estilos Globais */
+:root {
+    --primary-blue: #0052cc;
+    --light-blue: #e6f0ff;
+    --dark-blue: #0052cc;
+    --text-primary: #333;
+    --text-secondary: #f8f9fa;
+    --background-light: #ffffff;
+    --border-color: #dee2e6;
+    --pulse-color: rgba(99, 198, 223, 0.7);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: var(--text-primary);
+}
+
+/* ======================================================================= */
+/* 1. ESTILOS DA PÁGINA INICIAL (index.html) */
+/* ======================================================================= */
+.container-inicio {
+    background-color: var(--background-light);
+    width: 100%;
+    max-width: 450px;
+    height: 100%;
+    max-height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+}
+
+.inicio-header .app-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid var(--primary-blue);
+    margin-bottom: 1rem;
+}
+
+.inicio-header .app-title {
+    font-size: 2.5rem;
+    color: var(--dark-blue);
+    margin: 0;
+}
+
+.inicio-main .instrucao-principal {
+    font-size: 1.5rem;
+    color: var(--dark-blue);
+    margin: 2rem 0 1rem 0;
+}
+
+.inicio-main .caixa-texto-info {
+    background-color: var(--light-blue);
+    border-radius: 15px;
+    padding: 1.2rem;
+    margin-bottom: 3rem;
+}
+
+.caixa-texto-info p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.caixa-texto-info span {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.mic-button-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.mic-button-pulsing {
+    width: 80px;
+    height: 80px;
+    background-color: var(--primary-blue);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 0 0 0 var(--pulse-color);
+    animation: pulse 2s infinite;
+}
+
+.mic-icon {
+    width: 40px;
+    height: 40px;
+    color: white;
+}
+
+@keyframes pulse {
+    0% { transform: scale(0.95); box-shadow: 0 0 0 0 var(--pulse-color); }
+    70% { transform: scale(1); box-shadow: 0 0 0 15px rgba(0, 82, 204, 0); }
+    100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(0, 82, 204, 0); }
+}
+
+.inicio-footer p {
+    font-size: 1rem;
+    color: var(--dark-blue);
+}
+
+/* ======================================================================= */
+/* 2. ESTILOS DO CHATBOT (chat.html) */
+/* ======================================================================= */
+#chat-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 450px;
+    height: 100%;
+    max-height: 800px;
+    background-color: var(--background-light);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#chat-header {
+    background-color: var(--dark-blue);
+    color: var(--text-secondary);
+    padding: 1rem 1.5rem;
+    border-radius: 20px 20px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+.header-content {
+    display: flex;
+    align-items: center;
+}
+.chat-avatar-header {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 1rem;
+    border: 2px solid var(--light-blue);
+}
+#chat-header h1 {
+    font-size: 1.25rem;
+    margin: 0;
+    font-weight: 700;
+}
+#chat-header p {
+    font-size: 0.8rem;
+    margin: 0;
+    opacity: 0.9;
+}
+.tts-button {
+    background: none;
+    border: 2px solid var(--text-secondary);
+    color: var(--text-secondary);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s, color 0.2s;
+}
+.tts-button.active, .tts-button:hover {
+    background-color: var(--text-secondary);
+    color: var(--dark-blue);
+}
+.tts-button svg {
+    width: 24px;
+    height: 24px;
+}
+
+
+#messages {
+    flex-grow: 1;
+    padding: 1.5rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    scrollbar-width: thin;
+    scrollbar-color: #a3a3a3 #f1f5f9;
+}
+#messages::-webkit-scrollbar { width: 8px; }
+#messages::-webkit-scrollbar-track { background: #f1f5f9; }
+#messages::-webkit-scrollbar-thumb { background-color: #a3a3a3; border-radius: 10px; }
+
+.message-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    max-width: 85%;
+}
+.message-wrapper.user {
+    justify-content: flex-end;
+    align-self: flex-end;
+}
+.chat-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+.message {
+    padding: 0.75rem 1rem;
+    border-radius: 18px;
+    line-height: 1.5;
+}
+.message.bot {
+    background-color: #e9ecef;
+    color: var(--text-primary);
+    border-bottom-left-radius: 4px;
+}
+.message.user {
+    background-color: var(--primary-blue);
+    color: var(--text-secondary);
+    border-bottom-right-radius: 4px;
+}
+.message p { margin: 0 0 0.5rem 0; }
+.message p:last-child { margin-bottom: 0; }
+.message ul { padding-left: 20px; margin: 0.5rem 0; }
+
+
+#typing-container {
+    padding: 0 1.5rem 0.5rem 1.5rem;
+}
+#typing-container.hidden { display: none; }
+.typing-indicator span {
+    height: 8px; width: 8px; background-color: #9ca3af;
+    border-radius: 50%; display: inline-block;
+    margin: 0 1px;
+    animation: bounce 1.4s infinite ease-in-out both;
+}
+.typing-indicator span:nth-child(1) { animation-delay: -0.32s; }
+.typing-indicator span:nth-child(2) { animation-delay: -0.16s; }
+@keyframes bounce {
+    0%, 80%, 100% { transform: scale(0); }
+    40% { transform: scale(1.0); }
+}
+
+#chat-footer {
+    padding: 1rem;
+    border-top: 1px solid var(--border-color);
+    background-color: var(--background-light);
+    flex-shrink: 0;
+}
+#chat-form {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+#user-input {
+    flex-grow: 1;
+    border: 1px solid var(--border-color);
+    border-radius: 9999px;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+#user-input:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 2px var(--light-blue);
+}
+#user-input:disabled {
+    background-color: #f1f5f9;
+}
+#chat-form button {
+    border-radius: 50%;
+    border: none;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    flex-shrink: 0;
+}
+#chat-form button:active { transform: scale(0.95); }
+#chat-form button:disabled {
+    background-color: #ced4da;
+    cursor: not-allowed;
+}
+
+#mic-button {
+    background-color: --primary-blue;
+    color: --primary-blue;
+    color: --primary-blue;
+}
+#mic-button:hover { background-color: --primary-blue; }
+#mic-button.listening {
+    background-color: #e60023;
+    color: white;
+    animation: pulseMic 1.5s infinite;
+}
+
+@keyframes pulseMic {
+    0% { box-shadow: 0 0 0 0 rgba(230, 0, 35, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(230, 0, 35, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(230, 0, 35, 0); }
+}
+
+#send-button {
+    background-color: var(--primary-blue);
+    color: white;
+   }
+#send-button:hover { background-color: var(--dark-blue); }
+
+#chat-form button svg {
+    width: 24px;
+    height: 24px;
+}

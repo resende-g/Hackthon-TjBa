@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat com Esperança</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="chat-container">
+        <header id="chat-header">
+            <div class="header-content">
+                <img src="src\Esperanca_fundo.png" alt="Ícone da Esperança" class="chat-avatar-header">
+                <div>
+                    <h1>Esperança</h1>
+                    <p>Assistente para serviços públicos na Bahia</p>
+                </div>
+            </div>
+             <button id="tts-toggle" class="tts-button" title="Ativar/Desativar Leitura de Mensagens">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+            </button>
+        </header>
+
+        <main id="messages"></main>
+
+        <div id="typing-container" class="hidden">
+            <div class="message-wrapper">
+                <img src="src\esperanca_fundo.png" alt="Ícone da Esperança" class="chat-avatar">
+                <div class="message bot">
+                    <div class="typing-indicator"><span></span><span></span><span></span></div>
+                </div>
+            </div>
+        </div>
+
+        <footer id="chat-footer">
+            <form id="chat-form">
+                <input type="text" id="user-input" placeholder="Digite sua dúvida..." autocomplete="off">
+                <button type="button" id="mic-button" title="Enviar mensagem de voz">
+                     <img src="src\mic2.png" alt="Ícone de microfone" class="mic-icon">
+                </button>
+                <button type="submit" id="send-button" title="Enviar mensagem">
+                     <img src="src\send.png" alt="Ícone de microfone" class="mic-icon">
+                </button>
+            </form>
+        </footer>
+    </div>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
